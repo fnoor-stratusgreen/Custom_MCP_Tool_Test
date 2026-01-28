@@ -1,0 +1,25 @@
+{
+  "tools": [
+    {
+      "name": "checkHealth",
+      "description": "Calculates the financial health and risk status of a customer. Use this when asked about customer standing, credit risk, or overdue status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "customerId": {
+            "type": "string",
+            "description": "The NetSuite Internal ID of the customer."
+          }
+        },
+        "required": ["customerId"]
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" },
+          "risk_factors": { "type": "array" }
+        }
+      }
+    }
+  ]
+}
