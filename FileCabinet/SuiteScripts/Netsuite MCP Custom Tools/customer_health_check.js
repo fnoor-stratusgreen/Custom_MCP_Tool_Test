@@ -5,7 +5,7 @@
 define(['N/search', 'N/record'], (search, record) => {
 
     // This is the function Gemini will actually "call"
-    const checkCustomerHealth = (context) => {
+    const checkHealth = (context) => {
         const { customerId } = context;
 
         if (!customerId) {
@@ -48,6 +48,6 @@ define(['N/search', 'N/record'], (search, record) => {
     };
 
     return {
-        checkCustomerHealth: checkCustomerHealth
+        checkHealth: checkHealth
     };
 });

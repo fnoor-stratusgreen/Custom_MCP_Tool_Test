@@ -1,8 +1,8 @@
 <tool scriptid="customtool_customer_health_check">
     <name>Customer Health Check</name>
     <description>Analyzes customer financial health for AI Agents.</description>
-    <scriptfile>[FileCabinet/SuiteScripts/Netsuite MCP Custom Tools/customer_health_check.js]</scriptfile>
-    <rpcschema>[FileCabinet/SuiteScripts/Netsuite MCP Custom Tools/customer_health_check_schema.json]</rpcschema>
+    <scriptfile>[/SuiteScripts/Netsuite MCP Custom Tools/customer_health_check.js]</scriptfile>
+    <rpcschema>[/SuiteScripts/Netsuite MCP Custom Tools/customer_health_check_schema.json]</rpcschema>
     <exposeto3rdpartyagents>T</exposeto3rdpartyagents> 
     <permissions>
         <permission>
